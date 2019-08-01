@@ -1,1 +1,0 @@
-This page is for the API reference.
