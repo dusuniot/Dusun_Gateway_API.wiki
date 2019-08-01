@@ -5,8 +5,8 @@ Dusun IoT gateways support many protocols for wireless connectivity types includ
 ### Gateway configuration
 Before developing on the gateway to get or send data to IoT sensors, users should do some configuration. Configuration details are the in [this page](https://www.dusuniot.com/gateways).
 
-##Developing an application using APIs 
+## Developing an application using APIs 
 ### API reference
 Dusun has provided a library (please see the code files) in which a set of APIs can be used to fetch data from the IoT sensors/devices. The API library includes the static link library (librbsdk.a) and a corresponding header file (rbsdk.h). The API functions can be seen from the header file (rbsdk.h). A functions introduction can refer to [API reference](https://www.dusuniot.com/gateways) page.
-### Developing an application communicating IoT sensors/devices
+### Writing an application with APIs
 ### Compiling and running the application
