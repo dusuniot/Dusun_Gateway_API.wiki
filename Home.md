@@ -9,6 +9,6 @@ Before developing on the gateway to get or send data to IoT sensors, users shoul
 ### API reference
 Dusun has provided a library (please see the code files) in which a set of APIs can be used to fetch data from the IoT sensors/devices. The API library includes the static link library (librbsdk.a) and a corresponding header file (rbsdk.h). The API functions can be seen from the header file (rbsdk.h). A functions introduction can refer to [API reference](https://www.dusuniot.com/gateways) page.
 ### Writing an application with APIs
-Writing an application to communicate with sensors and cloud is in fact writing a C/C++ linux application with APIs dusun provided. The coding flow can refer to [the examples](https://www.dusuniot.com/gateways).
+Writing an application to communicate with sensors and cloud is in fact writing a C/C++ linux application with APIs dusun provided. The coding flow can be refered to [the examples](https://www.dusuniot.com/gateways).
 ### Compiling and running the application
 After the above writing code step is completed, users can compile the code and run the applications on the gateway. The [compiling and running](https://www.dusuniot.com/gateways) page shows the procedures.
