@@ -1,6 +1,6 @@
 ## Code compiling and running 
 
-The examples in the code files can be compiled following the steps below:
+The examples in the code files can be compiled and run in the gateway following the steps below:
 
 1. **Get the Openwork toolchain and copy it to a Linux PC.** Get the cross compile OpenWrt-Toolchain from Dusun, whose name is openwrt-sdk-ramips-mt7620_gcc-4.8-linaro_uClibc-0.9.33.2.
    Linux-x86_64.tar.bz2. 4.   Decompress the downloaded OpenWrt Toolchain to a local folder (E.g.: home/software/OpenWrt-SDK).
