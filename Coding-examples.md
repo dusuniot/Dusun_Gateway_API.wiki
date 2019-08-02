@@ -2,12 +2,12 @@
 
 This section shows how to use the provided APIs to communicate with a ZigBee sensor. Please follow the steps to complete a program:
 
-1. Init the sdk by calling rbsdk_init(NULL, NULL); 
-2. Write corresponding callback functions, and fill them in a stDevMsgCb struct which is used by `rbsdk_dev_msgcb_set` to set the callback functions. 
+1. Init the sdk by calling `rbsdk_init(NULL, NULL)`; 
+2. Write corresponding callback functions, and fill them in a `stDevMsgCb` struct which is used by `rbsdk_dev_msgcb_set` to set the callback functions. 
 3. Write functions which call the send data API functions to send  data to sensors. 
 
 When the callback functions are invoked, the data is reported from the sensors. For example, the rpt_door function can print the door status reported. If your sensor report data using a customized ZigBee cluster or
-customized data format, you should write the rpt_cmd and rpt_attr callback functions in which you can get the sensor data to be processed.
+customized data format, you should write the `rpt_cmd `and `rpt_attr `callback functions in which you can get the sensor data to be processed.
 
 The code below shows how to use the provided APIs to get a Dusun door contact sensor data.
 
