@@ -15,9 +15,9 @@ The examples in the code files can be compiled following the steps below:
 
 3. Then open a terminal on the Linux PC, and type the following commands:
 
-   `cd ./example
-    make
-    cd build`
+   `cd ./example`
+    `make`
+    `cd build`
 
    Finally, the test bin file which can be run in the gateway has been compiled.
 
