@@ -51,7 +51,7 @@ The examples in the code files can be compiled following the steps below:
 
      ![14](images/14.png)
 
-     Run the compiled test execute file (Figure below line 1),Then run include command in the terminal (Figure below line 7). We can see the callback functions `rpt_zwdev_added/ rpt_zwdev_online` are invoked and print the device information including the mac address（30AE7B63F3164646）. We then input the flowing command on the console (Figure below)
+     Run the compiled test execute file (Figure below line 1),then run include command in the terminal (Figure below line 7). We can see the callback functions `rpt_zwdev_added/ rpt_zwdev_online` are invoked and print the device information including the mac address（30AE7B63F3164646）. We then input the flowing command on the console (Figure below)
 
      cmd 30AE7B63F3164646 0 96 13 0002250100 
 
