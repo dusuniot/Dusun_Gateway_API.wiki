@@ -17,11 +17,9 @@ The examples in the code files can be compiled following the steps below:
 
 3. Then open a terminal on the Linux PC, and type the following commands:
 
-   `cd ./example`
-
-   `make` 
-
-   `cd build`
+   `cd ./example
+    make
+    cd build`
 
    Finally, the test bin file which can be run in the gateway has been compiled.
 
@@ -30,8 +28,7 @@ The examples in the code files can be compiled following the steps below:
 4.  **Copy the compiled test bin file into the gateway and run it.** There are some ways one can do it. Under Linux PC, you can use SCP command (scp local_file remote_username@remote_ip:remote_folder ) to do it. Make sure the gateway is connected to the same router with PC, then run the following commands:
 
    `scp /home/software/test/example/test root@192.168.66.1:/user/bin`
-
-    Then remote login to the gateway using SSH commands or SSH client (windows: putty or SecureCrt) and run the copied bin file. 
+Then remote login to the gateway using SSH commands or SSH client (windows: putty or SecureCrt) and run the copied bin file. 
 
 5. **Joining the sensor to the gateway.** 
 
