@@ -9,7 +9,7 @@ The examples in the code files can be compiled following the steps below:
    `git clone https://github.com/dusuniot/Dusun_Gateway_API.git`
    Then open ./example/make folder, and edit the arch.mk file to revise the CROSSTOOLDIR to the OpenWrt toolchain directory you created above as depicted in the figure below.
 
-   ![](images\11.png)
+   ![](.\images\11.png)
 
    
 
@@ -21,7 +21,7 @@ The examples in the code files can be compiled following the steps below:
 
    Finally, the test bin file which can be run in the gateway has been compiled.
 
-   ![](images\12.png)
+   ![](.\images\12.png)
 
 4. **Copy the compiled test bin file into the gateway and run it.** There are some ways one can do it. Under Linux PC, you can use SCP command (scp local_file remote_username@remote_ip:remote_folder ) to do it. Make sure the gateway is connected to the same router with PC, then run the following commands:
 
@@ -37,11 +37,11 @@ The examples in the code files can be compiled following the steps below:
 
      `dusun_ucmd.sh permit 1`
 
-     ![](images\17.png)
+     ![](.\images\17.png)
 
       The API function `rbsdk_add_dev` can be used in the application to allow the ZigBee device to join ZigBee network. This will start the ZigBee pairing procedure and connect the sensor to the gateway. Finally, we can see the report messages appearing in the console (Figure below). When the sensor is connected to the gateway, the `rpt_dev_added` function is invoked; When the communication begins, the `rpt_dev_online` function is invoked; When the sensor reports the door status, the `rpt_door` function is invoked and the door status is printed. If your sensor has a customized ZigBee cluster, the `rpt_cmd` and `rpt_attr` should be used to get the data.
 
-     ![18](images\18.png)
+     ![18](.\images\18.png)
 
      
 
@@ -49,7 +49,7 @@ The examples in the code files can be compiled following the steps below:
 
      Power up the light switch sensor and press any one button three times to start pairing with the gateway (figure below). 
 
-     ![14](images\14.png)
+     ![14](.\images\14.png)
 
      Run the compiled test execute file (Figure below line 1),Then run include command in the terminal (Figure below line 7). We can see the callback functions `rpt_zwdev_added/ rpt_zwdev_online` are invoked and print the device information including the mac address（30AE7B63F3164646）. We then input the flowing command on the console (Figure below)
 
@@ -59,4 +59,4 @@ The examples in the code files can be compiled following the steps below:
 
       It is can be seen that sensor button status has changed twice. The `rbsdk_zw_class_cmd` API function was used to send the command data. Please check `do_cmd_class_cmd` function listed in the code for more detail. The sensor data format can be checked in the sensor user manual and Z-Wave manual. (<u>0002250101 00: fixed; 02: button 2;25: class number; 01: command; 01: switch status on</u>) 
 
-     ![](images\16.png)
+     ![](.\images\16.png)
