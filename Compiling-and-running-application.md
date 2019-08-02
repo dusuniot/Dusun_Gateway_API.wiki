@@ -7,7 +7,7 @@ The examples in the code files can be compiled following the steps below:
 
 2. **Compiled the attached code files.** Using git to clone the code files:
    `git clone https://github.com/dusuniot/Dusun_Gateway_API.git`
-   Then Open ./example/make folder, and edit the arch.mk file to revise the CROSSTOOLDIR to the OpenWrt toolchain directory you created above as depicted in the figure below.
+   Then open ./example/make folder, and edit the arch.mk file to revise the CROSSTOOLDIR to the OpenWrt toolchain directory you created above as depicted in the figure below.
 
    ![](C:\Users\Administrator\Pictures\11.png)
 
@@ -23,10 +23,11 @@ The examples in the code files can be compiled following the steps below:
 
    ![](C:\Users\Administrator\Pictures\12.png)
 
-4.  **Copy the compiled test bin file into the gateway and run it.** There are some ways one can do it. Under Linux PC, you can use SCP command (scp local_file remote_username@remote_ip:remote_folder ) to do it. Make sure the gateway is connected to the same router with PC, then run the following commands:
+4. **Copy the compiled test bin file into the gateway and run it.** There are some ways one can do it. Under Linux PC, you can use SCP command (scp local_file remote_username@remote_ip:remote_folder ) to do it. Make sure the gateway is connected to the same router with PC, then run the following commands:
 
    `scp /home/software/test/example/test root@192.168.66.1:/user/bin`
-Then remote login to the gateway using SSH commands or SSH client (windows: putty or SecureCrt) and run the copied bin file. 
+
+   Then remote login to the gateway using SSH commands or SSH client (windows: putty or SecureCrt) and run the copied bin file. 
 
 5. **Joining the sensor to the gateway.** 
 
