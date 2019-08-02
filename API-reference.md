@@ -58,15 +58,15 @@ typedef struct stDevMsgCb {
 
 #### Functions for ZigBee operations
 
-<!--/*Function to initialize the SDK. */-->
+*/*Function to initialize the SDK. */*
 
 `int rbsdk_init(void *unused, int (*msgcb)(char *src, char *dest, char *msg));`
 
-<!--/*Function to get the SDK version. */-->
+*/*Function to get the SDK version. */*
 
  `int rbsdk_vers(char *version);`
 
-<!--/*A General Call Functions. */-->
+*/*A General Call Functions. */*
 
 `int rbsdk_call(char *mac, char *attr, int setOrget, void *jvalue);`
 
