@@ -57,6 +57,6 @@ The examples in the code files can be compiled and run in the gateway following 
 
      cmd 30AE7B63F3164646 0 96 13 0002250101
 
-      It is can be seen that sensor button status has changed twice. The `rbsdk_zw_class_cmd` API function was used to send the command data. Please check `do_cmd_class_cmd` function listed in the code for more detail. The sensor data format can be checked in the sensor user manual and Z-Wave manual. (<u>0002250101 00: fixed; 02: button 2;25: class number; 01: command; 01: switch status on</u>) 
+      It can be seen that sensor button status has changed twice. The `rbsdk_zw_class_cmd` API function was used to send the command data. Please check `do_cmd_class_cmd` function listed in the code for more detail. The sensor data format can be checked in the sensor user manual and Z-Wave manual. (<u>0002250101 00: fixed; 02: button 2;25: class number; 01: command; 01: switch status on</u>) 
 
      ![16](images/16.png)
