@@ -1,4 +1,4 @@
-This wiki provides information about how to develop ZigBee/Z-Wave applications on Dusun's smart IoT gateways. For information about Dusun gateways, please visit [their link](https://www.dusuniot.com/gateways).
+This wiki provides information about how to develop ZigBee/Z-Wave applications on Dusun's smart IoT gateways. For information about Dusun gateways, please visit [here](https://www.dusuniot.com/gateways).
 ## Introduction
 ### Gateway feature summary
 Dusun IoT gateways support many protocols for wireless connectivity types including ZigBee 1.2/3.0, BLE(4.0/5.0/Mesh), Z-Wave, Wi-Fi, 3G/4G, etc. The gateways support MQTT, COAP and other standard IoT internet protocols, which make them be connected to any cloud platform. The gateway APIs let customers make their programs to control the data transfer procedure and and use their security mechanism. Dusun gateways are suitable for many IoT applications and have been widely applied in home automation, smart office, agriculture, rental apartment and other IoT solutions.
