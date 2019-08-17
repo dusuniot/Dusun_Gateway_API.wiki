@@ -6,19 +6,19 @@ The gateway can be configured following these steps:
 
 according to figure 2
 
-![figure 2 gateway to PC connection diagram](images/gateway to PC connection diagram.png)
+![1](images/1.png)
 
 ## Login to the gateway
 
 Open a web browser on PC, Input Gateway IP Address: 192.168.66.1；Enter the username and Password （Username: root Password: root），login to the gateway; 
 
-![authorization required](images/authorization required.png)
+![authorization_required](images/authorization_required.png)
 
 ## Make system configuration at the system menu
 
 The timezone, password and others can be revised here.
 
-![make system configuration](images/make system configuration.png)
+![2](images/2.png)
 
 ## Configure network at the network sub-memu
 
