@@ -30,7 +30,7 @@ The timezone, password and others can be revised here.
 
 such as ZWave manage and MQTT settings
 
-![develop_application_communicating_with z-wave_device](images/develop_application_communicating_with z-wave_device.png)
+![develop_application_communicating_with_zwave_device](images/develop_application_communicating_with_zwave_device.png)
 
 
 
