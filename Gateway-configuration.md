@@ -1,5 +1,3 @@
-# Gateway Configuration
-
 The gateway can be configured following these steps:
 
 ## Connect the gateway to the PC and power up
@@ -22,9 +20,9 @@ The timezone, password and others can be revised here.
 
 ## Configure network at the network sub-memu
 
-![Interface Overview](images/Figure11 Interface Overview.png)
+![Interface_Overview](images/Interface_Overview.png)
 
-![Figure12 Interfaces-WAN Configuration](images/Figure12 Interfaces-WAN Configuration.png)
+![interfaces_wan_configuration](images/interfaces_wan_configuration.png)
 
 
 
@@ -32,7 +30,7 @@ The timezone, password and others can be revised here.
 
 such as ZWave manage and MQTT settings
 
-![develop application communicating with z-wave device](images/develop application communicating with z-wave device.png)
+![develop_application_communicating_with z-wave_device](images/develop_application_communicating_with z-wave_device.png)
 
 
 
